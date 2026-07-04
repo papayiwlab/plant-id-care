@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Public+Sans:wght@400;500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  .ph { position: relative; width: 390px; height: 844px; background: #100d09; border-radius: 46px; padding: 7px; box-shadow: 0 24px 60px -20px rgba(0,0,0,.45), 0 0 0 2px rgba(0,0,0,.25); flex: none; }
+  .scr { position: relative; width: 100%; height: 100%; border-radius: 39px; overflow: hidden; }
+  .notch { position: absolute; top: 13px; left: 50%; transform: translateX(-50%); width: 116px; height: 30px; background: #100d09; border-radius: 16px; z-index: 50; }
+  .sb { position: absolute; top: 0; left: 0; right: 0; height: 52px; display: flex; align-items: flex-end; justify-content: space-between; padding: 0 26px 7px; z-index: 40; font-size: 14px; font-weight: 600; }
+  .sb-dots { display: flex; gap: 5px; align-items: center; }
+  .frow { display: flex; gap: 40px; align-items: flex-start; }
+</style>
+</helmet>
+
+<div style="width: max-content; min-width: 100%; min-height: 100vh; box-sizing: border-box; padding: 56px; background: #e7e5df; font-family: 'Public Sans', sans-serif;">
+
+  <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 30px; margin-bottom: 44px; max-width: 900px;">
+    <div>
+      <div style="margin-bottom: 8px; font-family: 'Newsreader', serif; font-size: 30px; font-weight: 600; color: #1f1b16; letter-spacing: -.01em;">{{ t_title }}</div>
+      <div style="font-size: 15px; color: #6b6357; max-width: 760px; line-height: 1.5;">{{ t_desc }}</div>
+    </div>
+    <div style="display: flex; background: #fff; border: 1px solid #d8d3c7; border-radius: 999px; padding: 3px; flex: none;">
+      <span onClick="{{ setTH }}" style="font-size: 13px; font-weight: 700; padding: 8px 16px; border-radius: 999px; cursor: pointer; background: {{ thBg }}; color: {{ thColor }};">ไทย</span>
+      <span onClick="{{ setEN }}" style="font-size: 13px; font-weight: 700; padding: 8px 16px; border-radius: 999px; cursor: pointer; background: {{ enBg }}; color: {{ enColor }};">EN</span>
+    </div>
+  </div>
+
+  <!-- ============ DIRECTION A ============ -->
+  <div style="display: flex; align-items: baseline; gap: 14px; margin-bottom: 6px;">
+    <div style="font-family: 'Newsreader', serif; font-size: 22px; font-weight: 600; color: #1f1b16;">{{ t_dirA }} · Botanical Reference</div>
+    <div style="font-size: 13px; color: #6b6357;">{{ t_dirAdesc }}</div>
+  </div>
+  <div style="display: flex; gap: 8px; margin-bottom: 26px; align-items: center;">
+    <span style="width: 22px; height: 22px; border-radius: 5px; background: #f6f2e9; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12);"></span>
+    <span style="width: 22px; height: 22px; border-radius: 5px; background: #211c15;"></span>
+    <span style="width: 22px; height: 22px; border-radius: 5px; background: #3d6b4a;"></span>
+    <span style="width: 22px; height: 22px; border-radius: 5px; background: #a85a6b;"></span>
+    <span style="width: 22px; height: 22px; border-radius: 5px; background: #4e8079;"></span>
+    <span style="width: 22px; height: 22px; border-radius: 5px; background: #8a7a3f;"></span>
+  </div>
+
+  <div class="frow" style="margin-bottom: 64px;">
+
+    <!-- A1: Capture -->
+    <div>
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6b6357; margin-bottom: 12px;">A1 · {{ t_capture }}</div>
+      <div class="ph">
+        <div class="scr" style="background: #141811; font-family: 'Public Sans', sans-serif;">
+          <div class="notch"></div>
+          <div class="sb" style="color: #fff;"><span>9:41</span><span class="sb-dots"><span style="width:17px;height:11px;border:1.5px solid #fff;border-radius:3px;display:inline-block;opacity:.9;"></span></span></div>
+
+          <div style="position:absolute; inset:52px 0 158px; background:#1c2317 url('assets/plants/monstera2.jpg') center/cover;">
+            <div style="position:absolute; inset:0; background: radial-gradient(120% 80% at 50% 38%, rgba(0,0,0,0) 40%, rgba(0,0,0,.5) 100%);"></div>
+            <div style="position:absolute; left:46px; top:120px; width:46px; height:46px; border-left:2.5px solid #f6f2e9; border-top:2.5px solid #f6f2e9; border-radius:4px 0 0 0;"></div>
+            <div style="position:absolute; right:46px; top:120px; width:46px; height:46px; border-right:2.5px solid #f6f2e9; border-top:2.5px solid #f6f2e9; border-radius:0 4px 0 0;"></div>
+            <div style="position:absolute; left:46px; bottom:120px; width:46px; height:46px; border-left:2.5px solid #f6f2e9; border-bottom:2.5px solid #f6f2e9; border-radius:0 0 0 4px;"></div>
+            <div style="position:absolute; right:46px; bottom:120px; width:46px; height:46px; border-right:2.5px solid #f6f2e9; border-bottom:2.5px solid #f6f2e9; border-radius:0 0 4px 0;"></div>
+            <div style="position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); font-family:'Newsreader',serif; font-style:italic; font-size:16px; color:rgba(246,242,233,.85); text-align:center; width:220px; line-height:1.4;">{{ t_a1center }}</div>
+            <div style="position:absolute; top:24px; left:50%; transform:translateX(-50%); background:rgba(20,24,17,.7); backdrop-filter:blur(6px); color:#f6f2e9; font-size:12.5px; padding:7px 14px; border-radius:999px; border:1px solid rgba(246,242,233,.18);">{{ t_hint }}</div>
+          </div>
+
+          <div style="position:absolute; left:0; right:0; bottom:0; height:158px; background:#141811; display:flex; align-items:center; justify-content:space-between; padding:0 40px;">
+            <div style="width:52px; height:52px; border-radius:10px; background:repeating-linear-gradient(135deg,#2a3422 0 7px,#323d28 7px 14px); box-shadow:inset 0 0 0 1.5px rgba(246,242,233,.3);"></div>
+            <div style="width:80px; height:80px; border-radius:50%; background:#f6f2e9; box-shadow:0 0 0 4px #141811, 0 0 0 6.5px #f6f2e9; display:flex; align-items:center; justify-content:center;">
+              <div style="width:60px; height:60px; border-radius:50%; background:#f6f2e9; box-shadow:inset 0 0 0 2px #141811;"></div>
+            </div>
+            <div style="width:52px; height:52px; border-radius:50%; background:rgba(246,242,233,.08); box-shadow:inset 0 0 0 1.5px rgba(246,242,233,.3); display:flex; align-items:center; justify-content:center; color:#f6f2e9;"><svg viewBox="0 0 24 24" fill="none" stroke="#f6f2e9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px;"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 4v5h-5"/></svg></div>
+          </div>
+          <div style="position:absolute; left:0; right:0; bottom:128px; display:flex; justify-content:center; gap:26px; font-size:13px; color:rgba(246,242,233,.55); font-weight:600;">
+            <span>{{ t_gallery }}</span><span style="color:#f6f2e9;">{{ t_capture }}</span><span>{{ t_flip }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- A2: Result + Care -->
+    <div>
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6b6357; margin-bottom: 12px;">A2 · {{ t_result }}</div>
+      <div class="ph">
+        <div class="scr" style="background: #f6f2e9; font-family: 'Public Sans', sans-serif;">
+          <div class="notch"></div>
+          <div style="position:absolute; top:0; left:0; right:0; height:300px; background:#cdd6bf url('assets/plants/monstera.jpg') center/cover;">
+            <div class="sb" style="color:#fff;"><span>9:41</span><span class="sb-dots"><span style="width:17px;height:11px;border:1.5px solid #fff;border-radius:3px;display:inline-block;"></span></span></div>
+            <div style="position:absolute; top:62px; left:22px; width:38px; height:38px; border-radius:50%; background:rgba(246,242,233,.85); display:flex; align-items:center; justify-content:center; font-size:20px; color:#1f1b16;">‹</div>
+            <div style="position:absolute; right:22px; bottom:18px; background:#3d6b4a; color:#f6f2e9; font-size:13px; font-weight:700; padding:7px 13px; border-radius:999px;">{{ t_match }}</div>
+          </div>
+          <div style="position:absolute; top:280px; left:0; right:0; bottom:0; background:#f6f2e9; border-radius:24px 24px 0 0; padding:24px 22px;">
+            <div style="display:inline-block; font-size:11px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#3d6b4a; border:1px solid #3d6b4a; padding:4px 10px; border-radius:999px; margin-bottom:12px;">{{ t_tropical }}</div>
+            <div style="font-family:'Newsreader',serif; font-size:28px; font-weight:600; color:#211c15; line-height:1.1; letter-spacing:-.01em;">{{ t_monstera }}</div>
+            <div style="font-family:'Newsreader',serif; font-style:italic; font-size:16px; color:#6b6357; margin-top:2px; margin-bottom:18px;">Monstera deliciosa</div>
+
+            <div style="display:flex; gap:10px; margin-bottom:18px;">
+              <div style="flex:1; background:#fff; border:1px solid #e2dacb; border-radius:14px; padding:13px 12px;">
+                <div style="font-size:11px; color:#6b6357; letter-spacing:.04em; text-transform:uppercase; font-weight:600;">{{ t_water }}</div>
+                <div style="font-family:'Newsreader',serif; font-size:19px; color:#211c15; margin-top:5px;">{{ t_every7 }}</div>
+              </div>
+              <div style="flex:1; background:#fff; border:1px solid #e2dacb; border-radius:14px; padding:13px 12px;">
+                <div style="font-size:11px; color:#6b6357; letter-spacing:.04em; text-transform:uppercase; font-weight:600;">{{ t_light }}</div>
+                <div style="font-family:'Newsreader',serif; font-size:19px; color:#211c15; margin-top:5px;">{{ t_indirect }}</div>
+              </div>
+              <div style="flex:1; background:#fff; border:1px solid #e2dacb; border-radius:14px; padding:13px 12px;">
+                <div style="font-size:11px; color:#6b6357; letter-spacing:.04em; text-transform:uppercase; font-weight:600;">{{ t_temp }}</div>
+                <div style="font-family:'Newsreader',serif; font-size:19px; color:#211c15; margin-top:5px;">18–27°</div>
+              </div>
+            </div>
+
+            <div style="border-top:1px solid #e2dacb; padding-top:14px; font-size:14px; line-height:1.6; color:#4a443a;">{{ t_careA }}</div>
+
+            <div style="position:absolute; left:22px; right:22px; bottom:24px; display:flex; gap:10px;">
+              <button style="flex:1; background:#3d6b4a; color:#f6f2e9; border:none; border-radius:14px; padding:16px; font-size:15px; font-weight:700; font-family:'Public Sans',sans-serif;">{{ t_addLib }}</button>
+              <button style="width:54px; background:#fff; border:1px solid #e2dacb; border-radius:14px; color:#211c15; display:flex; align-items:center; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#211c15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;"><path d="M12 20.5 4.6 13.1a4.6 4.6 0 0 1 6.5-6.5l.9.9.9-.9a4.6 4.6 0 0 1 6.5 6.5Z"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- A3: Library -->
+    <div>
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6b6357; margin-bottom: 12px;">A3 · {{ t_library }}</div>
+      <div class="ph">
+        <div class="scr" style="background: #f6f2e9; font-family: 'Public Sans', sans-serif;">
+          <div class="notch"></div>
+          <div class="sb" style="color:#1f1b16;"><span>9:41</span><span class="sb-dots"><span style="width:17px;height:11px;border:1.5px solid #1f1b16;border-radius:3px;display:inline-block;"></span></span></div>
+
+          <div style="position:absolute; top:52px; left:0; right:0; bottom:0; padding:14px 22px 0;">
+            <div style="display:flex; justify-content:space-between; align-items:baseline;">
+              <div style="font-family:'Newsreader',serif; font-size:27px; font-weight:600; color:#211c15;">{{ t_myPlants }}</div>
+              <div style="font-size:13px; color:#6b6357;">{{ t_count12 }}</div>
+            </div>
+            <div style="margin-top:14px; background:#fff; border:1px solid #e2dacb; border-radius:12px; padding:11px 14px; font-size:14px; color:#9a9384;">{{ t_search }}</div>
+
+            <div style="display:flex; gap:8px; margin-top:14px; overflow:hidden;">
+              <span style="background:#211c15; color:#f6f2e9; font-size:12.5px; font-weight:600; padding:7px 14px; border-radius:999px;">{{ t_all }}</span>
+              <span style="background:#fff; border:1px solid #e2dacb; color:#4a443a; font-size:12.5px; padding:7px 14px; border-radius:999px;">{{ t_foliage }}</span>
+              <span style="background:#fff; border:1px solid #e2dacb; color:#4a443a; font-size:12.5px; padding:7px 14px; border-radius:999px;">{{ t_succulent }}</span>
+              <span style="background:#fff; border:1px solid #e2dacb; color:#4a443a; font-size:12.5px; padding:7px 14px; border-radius:999px;">{{ t_herbs }}</span>
+            </div>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px;">
+              <div style="background:#fff; border:1px solid #e2dacb; border-radius:16px; overflow:hidden;">
+                <div style="height:108px; background:#cdd6bf url('assets/plants/monstera.jpg') center/cover; position:relative;"><span style="position:absolute; top:8px; right:8px; background:#a85a6b; color:#fff; font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px;">{{ t_waterBang }}</span></div>
+                <div style="padding:10px 11px;"><div style="font-family:'Newsreader',serif; font-size:15px; color:#211c15;">{{ t_monstera }}</div><div style="font-size:11.5px; color:#a85a6b; margin-top:3px; font-weight:600;">{{ t_overdue1 }}</div></div>
+              </div>
+              <div style="background:#fff; border:1px solid #e2dacb; border-radius:16px; overflow:hidden;">
+                <div style="height:108px; background:#cdd6bf url('assets/plants/spider.jpg') center/cover;"></div>
+                <div style="padding:10px 11px;"><div style="font-family:'Newsreader',serif; font-size:15px; color:#211c15;">{{ t_spider }}</div><div style="font-size:11.5px; color:#6b6357; margin-top:3px;">{{ t_left3 }}</div></div>
+              </div>
+              <div style="background:#fff; border:1px solid #e2dacb; border-radius:16px; overflow:hidden;">
+                <div style="height:108px; background:#d6cebf url('assets/plants/succulent.jpg') center/cover;"></div>
+                <div style="padding:10px 11px;"><div style="font-family:'Newsreader',serif; font-size:15px; color:#211c15;">{{ t_haworthia }}</div><div style="font-size:11.5px; color:#6b6357; margin-top:3px;">{{ t_left12 }}</div></div>
+              </div>
+              <div style="background:#fff; border:1px solid #e2dacb; border-radius:16px; overflow:hidden;">
+                <div style="height:108px; background:#c9d3bd url('assets/plants/snake.jpg') center/cover;"></div>
+                <div style="padding:10px 11px;"><div style="font-family:'Newsreader',serif; font-size:15px; color:#211c15;">{{ t_snake }}</div><div style="font-size:11.5px; color:#6b6357; margin-top:3px;">{{ t_left8 }}</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div style="position:absolute; left:0; right:0; bottom:0; height:74px; background:#fff; border-top:1px solid #e2dacb; display:flex; align-items:flex-start; justify-content:space-around; padding-top:11px; font-size:11px; color:#9a9384;">
+            <div style="text-align:center; color:#3d6b4a; font-weight:700;"><div style="display:flex; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#3d6b4a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;"><path d="M5 21c0-9 6-15 15-15 0 9-6 15-15 15Z"/><path d="M5 21C8.5 16 12.5 12.5 17.5 10.5"/></svg></div>{{ t_navLib }}</div>
+            <div style="text-align:center;"><div style="display:flex; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#9a9384" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;"><path d="M3 8.5A2 2 0 0 1 5 6.5h2L8.5 4h7L17 6.5h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="12.5" r="3.2"/></svg></div>{{ t_navId }}</div>
+            <div style="text-align:center;"><div style="display:flex; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#9a9384" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg></div>{{ t_navSettings }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ DIRECTION B ============ -->
+  <div style="display: flex; align-items: baseline; gap: 14px; margin-bottom: 6px;">
+    <div style="font-family: 'Spectral', serif; font-size: 22px; font-weight: 600; color: #2a2521;">{{ t_dirB }} · Soft Care</div>
+    <div style="font-size: 13px; color: #8a8178;">{{ t_dirBdesc }}</div>
+  </div>
+  <div style="display: flex; gap: 8px; margin-bottom: 26px; align-items: center;">
+    <span style="width: 22px; height: 22px; border-radius: 7px; background: #faf7f2; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12);"></span>
+    <span style="width: 22px; height: 22px; border-radius: 7px; background: #2a2521;"></span>
+    <span style="width: 22px; height: 22px; border-radius: 7px; background: #c2683f;"></span>
+    <span style="width: 22px; height: 22px; border-radius: 7px; background: #7e8b6a;"></span>
+    <span style="width: 22px; height: 22px; border-radius: 7px; background: #d8a24b;"></span>
+    <span style="width: 22px; height: 22px; border-radius: 7px; background: #b0795f;"></span>
+  </div>
+
+  <div class="frow">
+
+    <!-- B1: Capture -->
+    <div>
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8a8178; margin-bottom: 12px;">B1 · {{ t_capture }}</div>
+      <div class="ph">
+        <div class="scr" style="background: #1a1512; font-family: 'Hanken Grotesk', sans-serif;">
+          <div class="notch"></div>
+          <div class="sb" style="color:#fff;"><span>9:41</span><span class="sb-dots"><span style="width:17px;height:11px;border:1.5px solid #fff;border-radius:3px;display:inline-block;opacity:.9;"></span></span></div>
+
+          <div style="position:absolute; top:84px; left:18px; right:18px; bottom:172px; border-radius:32px; overflow:hidden; background:#2a2018 url('assets/plants/monstera2.jpg') center/cover; box-shadow:0 0 0 1px rgba(255,255,255,.08);">
+            <div style="position:absolute; inset:0; background:radial-gradient(110% 70% at 50% 40%, rgba(0,0,0,0) 45%, rgba(0,0,0,.45) 100%);"></div>
+            <div style="position:absolute; left:50%; top:46%; transform:translate(-50%,-50%); width:170px; height:170px; border:2px dashed rgba(250,247,242,.5); border-radius:50%;"></div>
+            <div style="position:absolute; left:50%; top:70%; transform:translate(-50%,-50%); text-align:center; color:rgba(250,247,242,.9); width:230px;">
+              <div style="font-family:'Spectral',serif; font-size:18px; margin-bottom:4px;">{{ t_b1title }}</div>
+              <div style="font-size:13px; color:rgba(250,247,242,.7);">{{ t_b1sub }}</div>
+            </div>
+          </div>
+
+          <div style="position:absolute; top:48px; left:50%; transform:translateX(-50%); background:rgba(194,104,63,.95); color:#fff; font-size:12.5px; font-weight:700; padding:7px 15px; border-radius:999px; display:inline-flex; align-items:center; gap:6px;"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>{{ t_hint }}</div>
+
+          <div style="position:absolute; left:0; right:0; bottom:0; height:172px; background:#1a1512; display:flex; align-items:center; justify-content:space-between; padding:0 42px;">
+            <div style="width:54px; height:54px; border-radius:16px; background:repeating-linear-gradient(135deg,#3a2d22 0 7px,#43352757 7px 14px); box-shadow:inset 0 0 0 1.5px rgba(250,247,242,.25);"></div>
+            <div style="width:84px; height:84px; border-radius:50%; background:#c2683f; box-shadow:0 0 0 5px rgba(194,104,63,.25); display:flex; align-items:center; justify-content:center;">
+              <div style="width:64px; height:64px; border-radius:50%; background:#fff; box-shadow:inset 0 0 0 3px #c2683f;"></div>
+            </div>
+            <div style="width:54px; height:54px; border-radius:16px; background:rgba(250,247,242,.08); box-shadow:inset 0 0 0 1.5px rgba(250,247,242,.25); display:flex; align-items:center; justify-content:center; color:#faf7f2;"><svg viewBox="0 0 24 24" fill="none" stroke="#faf7f2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:22px;height:22px;"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 4v5h-5"/></svg></div>
+          </div>
+          <div style="position:absolute; left:0; right:0; bottom:138px; text-align:center; font-size:13px; color:rgba(250,247,242,.6);">{{ t_orGallery }}</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- B2: Result + Care -->
+    <div>
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8a8178; margin-bottom: 12px;">B2 · {{ t_result }}</div>
+      <div class="ph">
+        <div class="scr" style="background: #faf7f2; font-family: 'Hanken Grotesk', sans-serif;">
+          <div class="notch"></div>
+          <div class="sb" style="color:#2a2521;"><span>9:41</span><span class="sb-dots"><span style="width:17px;height:11px;border:1.5px solid #2a2521;border-radius:3px;display:inline-block;"></span></span></div>
+
+          <div style="position:absolute; top:52px; left:0; right:0; bottom:0; overflow:hidden;">
+            <div style="padding:14px 18px 0;">
+              <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;">
+                <div style="width:40px; height:40px; border-radius:50%; background:#fff; box-shadow:0 1px 4px rgba(0,0,0,.08); display:flex; align-items:center; justify-content:center; font-size:20px; color:#2a2521;">‹</div>
+                <div style="background:#7e8b6a; color:#fff; font-size:13px; font-weight:700; padding:7px 14px; border-radius:999px;">{{ t_confident }}</div>
+              </div>
+              <div style="height:230px; border-radius:28px; background:#d9d2c2 url('assets/plants/monstera.jpg') center/cover; position:relative;"></div>
+              <div style="text-align:center; margin-top:18px;">
+                <div style="font-family:'Spectral',serif; font-size:30px; font-weight:600; color:#2a2521; line-height:1.05;">{{ t_monstera }}</div>
+                <div style="font-family:'Spectral',serif; font-style:italic; font-size:15px; color:#8a8178; margin-top:3px;">{{ t_bLatinSub }}</div>
+              </div>
+
+              <div style="display:flex; gap:12px; margin-top:20px;">
+                <div style="flex:1; background:#fff; border-radius:20px; padding:15px 10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,.05);">
+                  <div style="width:38px; height:38px; border-radius:50%; background:#eaf0e3; margin:0 auto 8px; display:flex; align-items:center; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#3f7da3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px;"><path d="M12 3.2c3 3.6 5.5 6.6 5.5 9.8a5.5 5.5 0 0 1-11 0c0-3.2 2.5-6.2 5.5-9.8Z"/></svg></div>
+                  <div style="font-size:11px; color:#8a8178;">{{ t_water }}</div>
+                  <div style="font-size:14px; font-weight:700; color:#2a2521; margin-top:2px;">{{ t_every7 }}</div>
+                </div>
+                <div style="flex:1; background:#fff; border-radius:20px; padding:15px 10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,.05);">
+                  <div style="width:38px; height:38px; border-radius:50%; background:#f6ecd9; margin:0 auto 8px; display:flex; align-items:center; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#c79a2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px;"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+                  <div style="font-size:11px; color:#8a8178;">{{ t_light }}</div>
+                  <div style="font-size:14px; font-weight:700; color:#2a2521; margin-top:2px;">{{ t_indirect }}</div>
+                </div>
+                <div style="flex:1; background:#fff; border-radius:20px; padding:15px 10px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,.05);">
+                  <div style="width:38px; height:38px; border-radius:50%; background:#f3e2da; margin:0 auto 8px; display:flex; align-items:center; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#c2683f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px;"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0Z"/></svg></div>
+                  <div style="font-size:11px; color:#8a8178;">{{ t_temp }}</div>
+                  <div style="font-size:14px; font-weight:700; color:#2a2521; margin-top:2px;">18–27°</div>
+                </div>
+              </div>
+
+              <div style="margin-top:16px; background:#fff; border-radius:18px; padding:15px 16px; font-size:13.5px; line-height:1.6; color:#5c554d; box-shadow:0 1px 4px rgba(0,0,0,.05);">{{ t_careB }}</div>
+            </div>
+
+            <div style="position:absolute; left:18px; right:18px; bottom:22px;">
+              <button style="width:100%; background:#c2683f; color:#fff; border:none; border-radius:18px; padding:17px; font-size:15px; font-weight:800; font-family:'Hanken Grotesk',sans-serif;">{{ t_addGardenPlus }}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- B3: Library -->
+    <div>
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8a8178; margin-bottom: 12px;">B3 · {{ t_library }}</div>
+      <div class="ph">
+        <div class="scr" style="background: #faf7f2; font-family: 'Hanken Grotesk', sans-serif;">
+          <div class="notch"></div>
+          <div class="sb" style="color:#2a2521;"><span>9:41</span><span class="sb-dots"><span style="width:17px;height:11px;border:1.5px solid #2a2521;border-radius:3px;display:inline-block;"></span></span></div>
+
+          <div style="position:absolute; top:52px; left:0; right:0; bottom:94px; overflow:hidden; padding:14px 18px 0;">
+            <div style="font-size:13px; color:#8a8178;">{{ t_greeting }}</div>
+            <div style="font-family:'Spectral',serif; font-size:26px; font-weight:600; color:#2a2521; margin-top:2px;">{{ t_myGarden }}</div>
+
+            <div style="margin-top:14px; background:#2a2521; border-radius:22px; padding:17px 18px; display:flex; align-items:center; justify-content:space-between;">
+              <div><div style="color:#d8a24b; font-size:13px; font-weight:700;">{{ t_waterTodayB }}</div><div style="color:#fff; font-family:'Spectral',serif; font-size:24px; margin-top:2px;">{{ t_2plants }}</div></div>
+              <button style="background:#c2683f; color:#fff; border:none; border-radius:14px; padding:11px 16px; font-size:13px; font-weight:700; font-family:'Hanken Grotesk',sans-serif;">{{ t_waterNow }}</button>
+            </div>
+
+            <div style="display:flex; gap:8px; margin-top:16px;">
+              <span style="background:#c2683f; color:#fff; font-size:12.5px; font-weight:700; padding:7px 14px; border-radius:999px;">{{ t_all12 }}</span>
+              <span style="background:#fff; color:#5c554d; font-size:12.5px; padding:7px 14px; border-radius:999px; box-shadow:0 1px 3px rgba(0,0,0,.05);">{{ t_foliage }}</span>
+              <span style="background:#fff; color:#5c554d; font-size:12.5px; padding:7px 14px; border-radius:999px; box-shadow:0 1px 3px rgba(0,0,0,.05);">{{ t_succulent }}</span>
+            </div>
+
+            <div style="margin-top:16px; display:flex; flex-direction:column; gap:11px;">
+              <div style="display:flex; align-items:center; gap:13px; background:#fff; border-radius:18px; padding:11px; box-shadow:0 1px 4px rgba(0,0,0,.05);">
+                <div style="width:54px; height:54px; border-radius:14px; background:#d9d2c2 url('assets/plants/monstera.jpg') center/cover; flex:none;"></div>
+                <div style="flex:1;"><div style="font-family:'Spectral',serif; font-size:16px; color:#2a2521;">{{ t_monstera }}</div><div style="font-size:12px; color:#c2683f; font-weight:700; margin-top:2px;">{{ t_overdueB }}</div></div>
+                <div style="width:34px; height:34px; border-radius:50%; box-shadow:inset 0 0 0 3px #f0e7da; border-top:3px solid #c2683f; transform:rotate(45deg);"></div>
+              </div>
+              <div style="display:flex; align-items:center; gap:13px; background:#fff; border-radius:18px; padding:11px; box-shadow:0 1px 4px rgba(0,0,0,.05);">
+                <div style="width:54px; height:54px; border-radius:14px; background:#d3ddc6 url('assets/plants/spider.jpg') center/cover; flex:none;"></div>
+                <div style="flex:1;"><div style="font-family:'Spectral',serif; font-size:16px; color:#2a2521;">{{ t_spider }}</div><div style="font-size:12px; color:#7e8b6a; font-weight:700; margin-top:2px;">{{ t_left3 }}</div></div>
+                <div style="width:34px; height:34px; border-radius:50%; box-shadow:inset 0 0 0 3px #f0e7da; border-top:3px solid #7e8b6a; border-right:3px solid #7e8b6a;"></div>
+              </div>
+              <div style="display:flex; align-items:center; gap:13px; background:#fff; border-radius:18px; padding:11px; box-shadow:0 1px 4px rgba(0,0,0,.05);">
+                <div style="width:54px; height:54px; border-radius:14px; background:#ddd4c4 url('assets/plants/succulent.jpg') center/cover; flex:none;"></div>
+                <div style="flex:1;"><div style="font-family:'Spectral',serif; font-size:16px; color:#2a2521;">{{ t_haworthia }}</div><div style="font-size:12px; color:#8a8178; margin-top:2px;">{{ t_left12 }}</div></div>
+                <div style="width:34px; height:34px; border-radius:50%; box-shadow:inset 0 0 0 3px #f0e7da; border-top:3px solid #d8a24b; border-right:3px solid #d8a24b; border-bottom:3px solid #d8a24b;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div style="position:absolute; left:0; right:0; bottom:0; height:94px; background:#fff; box-shadow:0 -1px 8px rgba(0,0,0,.05); display:flex; align-items:flex-start; justify-content:space-between; padding:15px 36px 0;">
+            <div style="text-align:center; color:#c2683f; font-size:11px; font-weight:700;"><div style="display:flex; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#c2683f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="width:19px;height:19px;"><path d="M5 21c0-9 6-15 15-15 0 9-6 15-15 15Z"/><path d="M5 21C8.5 16 12.5 12.5 17.5 10.5"/></svg></div>{{ t_navGarden }}</div>
+            <div style="text-align:center; color:#b5ac9f; font-size:11px;"><div style="display:flex; justify-content:center;"><svg viewBox="0 0 24 24" fill="none" stroke="#b5ac9f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="width:19px;height:19px;"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg></div>{{ t_navSettings }}</div>
+          </div>
+          <div style="position:absolute; left:50%; bottom:34px; transform:translateX(-50%); width:64px; height:64px; border-radius:50%; background:#c2683f; box-shadow:0 8px 20px -4px rgba(194,104,63,.6); display:flex; align-items:center; justify-content:center; color:#fff;"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:26px;height:26px;"><path d="M3 8.5A2 2 0 0 1 5 6.5h2L8.5 4h7L17 6.5h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="12.5" r="3.2"/></svg></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    let saved = null;
+    try { saved = localStorage.getItem('plantidcare_lang'); } catch(e) {}
+    this.state = { lang: (saved === 'en' || saved === 'th') ? saved : 'th' };
+  }
+  setLang(lang) { this.setState({ lang }); try { localStorage.setItem('plantidcare_lang', lang); } catch(e) {} }
+  L(th, en) { return this.state.lang === 'en' ? en : th; }
+  renderVals() {
+    const en = this.state.lang === 'en';
+    return {
+      setTH: () => this.setLang('th'), setEN: () => this.setLang('en'),
+      thBg: !en ? '#c2683f' : 'transparent', thColor: !en ? '#fff' : '#8a8178',
+      enBg: en ? '#c2683f' : 'transparent', enColor: en ? '#fff' : '#8a8178',
+
+      t_title: this.L('PlantIDCare — สองทิศทางการออกแบบ','PlantIDCare — Two Design Directions'),
+      t_desc: this.L('หน้าจอสำคัญที่สุด 3 หน้า (ถ่ายรูป → ผล + วิธีดูแล → คลังต้นไม้) ใน 2 ทิศทาง ต่างกันที่เลย์เอาต์และโทนสี เลือกทิศทางที่ชอบ แล้วต่อยอดเป็นโปรโตไทป์กดได้จริงครบ 9 หน้า','The three most important screens (Capture → Result + Care → Library) in two directions that differ in layout and color. Pick one and it becomes a full clickable 9-screen prototype.'),
+      t_dirA: this.L('ทิศทาง A','Direction A'),
+      t_dirAdesc: this.L('คู่มือพรรณไม้ · กระดาษครีม + หมึกเขียวเข้ม · Newsreader / Public Sans','Botanical field guide · cream paper + deep green ink · Newsreader / Public Sans'),
+      t_dirB: this.L('ทิศทาง B','Direction B'),
+      t_dirBdesc: this.L('เป็นกันเอง อบอุ่น มน · ขาวอุ่น + ดินเผา/เซจ · Spectral / Hanken Grotesk','Friendly, warm, rounded · warm white + terracotta/sage · Spectral / Hanken Grotesk'),
+
+      t_capture: this.L('ถ่ายรูป','Capture'),
+      t_result: this.L('ผล + วิธีดูแล','Result + Care'),
+      t_library: this.L('คลังต้นไม้','Library'),
+
+      t_hint: this.L('แสงดี = ระบุแม่นขึ้น','Good light = better ID'),
+      t_a1center: this.L('วางใบหรือทั้งต้นให้อยู่ในกรอบ','Frame the leaf or whole plant'),
+      t_gallery: this.L('คลังภาพ','Gallery'),
+      t_flip: this.L('สลับกล้อง','Flip'),
+
+      t_match: this.L('94% ตรงกัน','94% match'),
+      t_tropical: this.L('ไม้ใบเขตร้อน','Tropical foliage'),
+      t_monstera: this.L('มอนสเตอรา','Monstera'),
+      t_water: this.L('รดน้ำ','Water'),
+      t_every7: this.L('ทุก 7 วัน','Every 7 days'),
+      t_light: this.L('แสง','Light'),
+      t_indirect: this.L('รำไร','Indirect'),
+      t_temp: this.L('อุณหภูมิ','Temp'),
+      t_careA: this.L('เลี้ยงง่าย ทนทาน ชอบความชื้น เช็ดใบเดือนละครั้งให้ใบเงาและหายใจสะดวกขึ้นนะ','Easy and hardy, loves humidity. Wipe the leaves monthly to keep them glossy and breathing well.'),
+      t_addLib: this.L('เพิ่มเข้าคลังต้นไม้','Add to library'),
+
+      t_myPlants: this.L('ต้นไม้ของฉัน','My Plants'),
+      t_count12: this.L('12 ต้น','12 plants'),
+      t_search: this.L('ค้นหาต้นไม้…','Search plants…'),
+      t_all: this.L('ทั้งหมด','All'),
+      t_foliage: this.L('ไม้ใบ','Foliage'),
+      t_succulent: this.L('อวบน้ำ','Succulent'),
+      t_herbs: this.L('สมุนไพร','Herbs'),
+      t_waterBang: this.L('รดน้ำ!','Water!'),
+      t_overdue1: this.L('เลยกำหนด 1 วัน','1 day overdue'),
+      t_spider: this.L('เศรษฐีเรือนนอก','Spider Plant'),
+      t_haworthia: this.L('ฮาวอร์เทีย','Haworthia'),
+      t_snake: this.L('ลิ้นมังกร','Snake Plant'),
+      t_left3: this.L('รดอีก 3 วัน','3 days left'),
+      t_left8: this.L('รดอีก 8 วัน','8 days left'),
+      t_left12: this.L('รดอีก 12 วัน','12 days left'),
+      t_navLib: this.L('คลัง','Library'),
+      t_navId: this.L('ระบุ','Identify'),
+      t_navSettings: this.L('ตั้งค่า','Settings'),
+
+      t_b1title: this.L('ส่องไปที่ต้นไม้','Point at a plant'),
+      t_b1sub: this.L('แล้วแตะปุ่มเพื่อให้ AI ทายชนิด','then tap to let AI guess it'),
+      t_orGallery: this.L('หรือ เลือกจากคลังภาพ','or choose from gallery'),
+      t_confident: this.L('มั่นใจ 94%','94% confident'),
+      t_bLatinSub: this.L('Monstera deliciosa · ไม้ใบเขตร้อน','Monstera deliciosa · Tropical foliage'),
+      t_careB: this.L('เลี้ยงง่ายมาก เหมาะกับมือใหม่เลยล่ะ ชอบความชื้น เช็ดใบเดือนละครั้งให้ใบเงาสวย','Very easy — great for beginners. Loves humidity; wipe the leaves monthly for a lovely shine.'),
+      t_addGardenPlus: this.L('เพิ่มเข้าสวนของฉัน  +','Add to my garden  +'),
+
+      t_greeting: this.L('สวัสดีตอนเช้า','Good morning'),
+      t_myGarden: this.L('สวนของฉัน','My Garden'),
+      t_waterTodayB: this.L('วันนี้ต้องรดน้ำ','Water today'),
+      t_2plants: this.L('2 ต้น','2 plants'),
+      t_waterNow: this.L('รดน้ำเลย','Water now'),
+      t_all12: this.L('ทั้งหมด 12','All 12'),
+      t_overdueB: this.L('⚠ เลยกำหนดรดน้ำ 1 วัน','⚠ 1 day overdue'),
+      t_navGarden: this.L('สวน','Garden'),
+    };
+  }
+}
+</script>
+</body>
+</html>
