@@ -44,7 +44,7 @@ PlantIDCare คือโปรโตไทป์ Design Component สำหร�
 
 | หน้าแรกของแอป | ภาพรวมดีไซน์ |
 | --- | --- |
-| ![หน้าแรก PlantIDCare](screenshots/plant-id-care-app-home.png) | ![ภาพรวมดีไซน์ PlantIDCare](screenshots/plant-id-care-design-overview.png) |
+| ![หน้าแรก PlantIDCare](screenshots/plant-id-care-app-home-th.png) | ![ภาพรวมดีไซน์ PlantIDCare](screenshots/plant-id-care-design-overview-th.png) |
 
 | บอร์ด Direction TH | บอร์ด Direction EN |
 | --- | --- |
